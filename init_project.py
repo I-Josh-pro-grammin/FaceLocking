@@ -1,4 +1,8 @@
 """Initialize FaceX and download checksum-verified upstream models on request."""
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import hashlib
 from pathlib import Path
